@@ -4,4 +4,4 @@ Documentation will be placed here.
 
 [TestLink](./Project-Test) 
 
-![Lightbulb](images/lightbulb.jpg)
+[[images/lightbulb.jpg]]
