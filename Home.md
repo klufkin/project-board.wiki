@@ -2,6 +2,6 @@
 
 Documentation will be placed here.
 
-[TestLink](Project-Test.md) 
+[TestLink](/Project-Test) 
 
 ![Lightbulb](images/lightbulb.jpg)
